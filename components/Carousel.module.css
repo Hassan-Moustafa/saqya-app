@@ -1,0 +1,51 @@
+.wrap {
+  position: relative;
+  padding: 0 6px;
+}
+
+.viewport {
+  overflow: hidden;
+}
+
+.track {
+  display: flex;
+  transition: transform 0.55s cubic-bezier(0.65, 0, 0.35, 1);
+  will-change: transform;
+}
+
+.slide {
+  min-width: 0;
+}
+
+.nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--deep);
+  box-shadow: var(--shadow-soft);
+  font-size: 15px;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+.nav:hover {
+  background: var(--teal);
+  color: var(--white);
+}
+
+.navPrev {
+  right: -14px;
+}
+.navNext {
+  left: -14px;
+}
+
+@media (max-width: 640px) {
+  .nav {
+    display: none;
+  }
+}

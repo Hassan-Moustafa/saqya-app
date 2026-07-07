@@ -1,0 +1,25 @@
+.logoBox {
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  filter: grayscale(1);
+  opacity: 0.75;
+}
+.logoBox:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+  filter: grayscale(0);
+  opacity: 1;
+}
+.logoBox img {
+  max-height: 100%;
+  width: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}

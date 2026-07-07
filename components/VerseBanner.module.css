@@ -1,0 +1,23 @@
+.banner {
+  background: linear-gradient(135deg, var(--deep-2), var(--teal));
+  padding: 50px 0;
+  text-align: center;
+}
+
+.verse {
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2.6vw, 28px);
+  line-height: 1.9;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.verse span {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--gold-light);
+  font-weight: 700;
+}

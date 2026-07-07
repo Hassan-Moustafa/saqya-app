@@ -1,0 +1,111 @@
+.wrap {
+  position: relative;
+  background: linear-gradient(160deg, var(--deep-2), var(--deep));
+  padding: 90px 0;
+  overflow: hidden;
+}
+
+.comma {
+  position: absolute;
+  font-family: Georgia, serif;
+  font-size: 220px;
+  color: rgba(255, 255, 255, 0.06);
+  line-height: 1;
+  animation: pulse 3s ease-in-out infinite;
+  pointer-events: none;
+}
+.comma1 {
+  top: -40px;
+  right: 4%;
+  animation-duration: 3.4s;
+}
+.comma2 {
+  bottom: -80px;
+  left: 4%;
+  animation-duration: 2.6s;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.85;
+  }
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+}
+
+.title {
+  color: var(--white);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  text-align: center;
+  color: var(--white);
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 14px;
+  border: 3px solid rgba(255, 255, 255, 0.25);
+}
+
+.card h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.role {
+  font-size: 12px;
+  color: var(--gold-light);
+}
+
+.card hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin: 14px 0;
+}
+
+.card p {
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.85);
+  min-height: 40px;
+}
+
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  font-size: 15px;
+}
+.starOn {
+  color: var(--gold-light);
+}
+.starOff {
+  color: rgba(255, 255, 255, 0.25);
+}

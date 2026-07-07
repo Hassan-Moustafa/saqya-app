@@ -1,0 +1,182 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--deep);
+  min-height: 640px;
+  display: flex;
+  align-items: center;
+}
+
+.video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(9, 42, 49, 0.92), rgba(21, 122, 138, 0.68));
+  backdrop-filter: blur(3px);
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .inner {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+}
+
+.description {
+  color: var(--white);
+  text-align: center;
+}
+@media (min-width: 900px) {
+  .description {
+    text-align: right;
+  }
+}
+
+.description .eyebrow {
+  color: var(--gold-light);
+}
+
+.description h1 {
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4vw, 48px);
+  margin: 14px 0 16px;
+}
+
+.description p {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 480px;
+  margin: 0 auto 26px;
+}
+@media (min-width: 900px) {
+  .description p {
+    margin: 0 0 26px;
+  }
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 30px;
+}
+@media (min-width: 900px) {
+  .controls {
+    justify-content: flex-start;
+  }
+}
+
+.controls button {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--white);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 15px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.controls button:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  transform: scale(1.08);
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  border: none;
+  padding: 0;
+  transition: width 0.3s ease, background 0.3s ease, border-radius 0.3s ease;
+}
+.dotActive {
+  width: 26px;
+  border-radius: 20px;
+  background: var(--gold-light);
+}
+
+/* ===== المكدس الدائرى ===== */
+.stack {
+  position: relative;
+  height: 380px;
+  width: 100%;
+}
+
+.slideImg {
+  position: absolute;
+  top: 50%;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  transition: all 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+  border: 4px solid rgba(255, 255, 255, 0.5);
+}
+
+.pos0 {
+  right: 32%;
+  width: 300px;
+  height: 300px;
+  z-index: 4;
+  transform: translateY(-50%);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+.pos1 {
+  right: 10%;
+  width: 240px;
+  height: 240px;
+  z-index: 3;
+  transform: translateY(-50%);
+  opacity: 0.9;
+}
+.pos2 {
+  right: -6%;
+  width: 190px;
+  height: 190px;
+  z-index: 2;
+  transform: translateY(-50%);
+  opacity: 0.75;
+}
+.pos3 {
+  right: -18%;
+  width: 130px;
+  height: 130px;
+  z-index: 1;
+  transform: translateY(-50%);
+  opacity: 0.55;
+}
+
+@media (max-width: 899px) {
+  .stack {
+    height: 260px;
+  }
+  .pos0 { right: 26%; width: 200px; height: 200px; }
+  .pos1 { right: 6%; width: 160px; height: 160px; }
+  .pos2 { right: -8%; width: 125px; height: 125px; }
+  .pos3 { right: -20%; width: 90px; height: 90px; }
+}
